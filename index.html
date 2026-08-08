@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+      <h1>Table Generator</h1>
+      <form onsubmit="myFunction(event)">
+        <label>
+          Enter a number to generate the table <br> <br>
+          <input id="form-1" type="number" placeholder="Enter a number"/> <br> <br>
+        </label>
+
+        <label>
+          Enter the length of the table 
+          <input id="form-2" type="number" placeholder="Enter the length" /> 
+        </label>
+
+        <div class="box-container"><button class="box" id="Generate" type="submit">Generate</button>
+         <button class="box2" id="Reset" type="reset" onclick="myFunction2()">Reset</button></div>
+      </form> <br> <br>
+      <div id="output-box">
+        <p id="output"></p>
+      </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
